@@ -11,7 +11,7 @@ accountable rather than scattered shell-outs.
 ## Install
 
 ```sh
-npm install @bounded-systems/gh @bounded-systems/env @bounded-systems/proc @bounded-systems/policy @bounded-systems/github-budget
+npx jsr add @bounded-systems/gh @bounded-systems/env @bounded-systems/proc @bounded-systems/policy @bounded-systems/github-budget
 ```
 
 ## Usage
