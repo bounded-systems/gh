@@ -1,5 +1,12 @@
 # @bounded-systems/gh
 
+## 0.1.1
+
+### Patch Changes
+
+- 3bddf3f: Document the public API, and re-export what gh's signatures use from its dependencies: the types `CommandResult`, `SpawnCaptureResult`, `PolicyDecision`, `PolicyRole`, `PolicyState` and `RateLimitDeps`, and the `BucketBudgetExhaustedError` class.
+- dfb5a4d: Pin `@bounded-systems/env` to `^0.2.0`, `@bounded-systems/github-budget` to `^0.1.0`, `@bounded-systems/policy` to `^0.2.1` and `@bounded-systems/proc` to `^0.2.3`.
+
 ## 0.1.0
 
 ### Minor Changes
